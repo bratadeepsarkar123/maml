@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# PyTorch
+*.pth
+*.pt
+
+# Jupyter
+.ipynb_checkpoints
+
+# Project Data (Large binaries)
+*.npy
+data/
+results/
+
+# User-specific
+.gemini/
+.idea/
+.vscode/
+venv/
+env/
